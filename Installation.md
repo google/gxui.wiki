@@ -1,7 +1,7 @@
 **Troubleshooting**
 * Error:
 `$ go get github.com/go-gl/gl/v3.2-core/gl
-# github.com/go-gl/gl/v3.2-core/gl
+\# github.com/go-gl/gl/v3.2-core/gl
 src/github.com/go-gl/gl/v3.2-core/gl/procaddr.go:52:21: fatal error: GL/glx.h: No such file or directory
   #include <GL/glx.h>
                      ^
